@@ -1,57 +1,218 @@
-# Biomedical Engineer/Data Analyst
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Omkar Dicholkar | Biomedical Engineering & Sports Biomechanics Portfolio</title>
+  <style>
+    :root {
+      --primary: #0f2942;
+      --accent: #1d6fa5;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 3.5rem 1.5rem;
+      text-align: center;
+    }
+    header h1 { font-size: 2.3rem; margin-bottom: 0.4rem; letter-spacing: -0.5px; }
+    header .subtitle { font-size: 1.1rem; color: #cbd5e1; max-width: 750px; margin: 0 auto 1.2rem; }
+    .links a {
+      display: inline-block;
+      color: #fff;
+      background: rgba(255,255,255,0.12);
+      padding: 0.45rem 0.95rem;
+      margin: 0.25rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: background 0.2s;
+    }
+    .links a:hover { background: var(--accent); }
+    main { max-width: 960px; margin: 2rem auto; padding: 0 1.25rem; }
+    section { margin-bottom: 2.5rem; }
+    h2 {
+      font-size: 1.4rem;
+      color: var(--primary);
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 0.35rem;
+      margin-bottom: 1.1rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.35rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .card h3 { color: var(--primary); font-size: 1.1rem; margin-bottom: 0.2rem; }
+    .meta { font-size: 0.88rem; color: var(--muted); margin-bottom: 0.65rem; font-weight: 500; }
+    ul { padding-left: 1.2rem; }
+    li { margin-bottom: 0.4rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+    .tag {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0369a1;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      margin: 0.2rem 0.2rem 0 0;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
 
-#### Technical Skills: Python, SQL,PowerBI,MS Office, MATLAB, Keil uCompiler, Proteus Simulation, ABAQUS CAE, AutoCAD, Solidworks, LaTex
+<header>
+  <h1>Omkar Dicholkar</h1>
+  <p class="subtitle">Biomedical Engineer &amp; Sports Scientist | Optical Motion Capture, Human Biomechanics, Wearable Sensors &amp; Rehabilitation Technology</p>
+  <div class="links">
+    <a href="mailto:omi.dich001@gmail.com">Email</a>
+    <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+    <a href="#projects">Research Projects</a>
+    <a href="#education">Education</a>
+  </div>
+</header>
 
-### Education
-- MSc. Biomedical Engineering- UGent _2016-2017_(incomplete)
-- Bachelor of Biomedical Engineering- University of Mumbai _2011-2014_
-- Diploma in Medical Electronics- MSBTE _2008-2011_
+<main>
+  <section id="about">
+    <h2>Research Profile</h2>
+    <div class="card">
+      <p>
+        Biomedical Engineer and Scientific Officer with over 10 years of instrumentation, clinical systems, and applied biomechanics experience, bridging medical hardware engineering with elite human performance science. Technical expertise spans <strong>3D optical motion capture (Qualisys AB)</strong>, <strong>3D medical volumetry</strong>, <strong>Robot Operating System (ROS)</strong>, and <strong>physiological data analytics (Python, SQL)</strong>. Currently advancing graduate training in <em>High Performance Sport: Strength &amp; Conditioning</em> (UCAM, Spain) following graduate biomedical engineering coursework at Ghent University, Belgium. Seeking <strong>Doctoral (PhD)</strong> or <strong>Research Engineer</strong> positions in Human Biomechanics, Wearable Sensor Validation, Rehabilitation Robotics, and Neuromuscular Performance.
+      </p>
+    </div>
+  </section>
 
-### Work Experience
-**Biomedical Engineeer @ Tata Memorial Hospital (M/s. PSAS), Mumbai (July 2022 - Present)**
-- Tendering & Procurement process of equipments under Dept of Nuclear Medicine (primarily), Dept. of Radiodiagnosis, & Dept of Radiation Oncology
-- Attending breakdown calls for all equipments from the above department (Eg CT, MRI, DSA Cathlab,XRay/DR, Linear Accelerators, PET/SPECT CT etc.)
+  <section id="skills">
+    <h2>Technical &amp; Experimental Toolkit</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Biomechanics &amp; Motion Capture</h3>
+        <span class="tag">Qualisys AB Mocap</span>
+        <span class="tag">3D Kinematics &amp; Kinetics</span>
+        <span class="tag">Clinical Gait Analysis</span>
+        <span class="tag">Sports Biomechanics</span>
+      </div>
+      <div class="card">
+        <h3>Robotics &amp; Medical Imaging</h3>
+        <span class="tag">Robot Operating System (ROS)</span>
+        <span class="tag">Optical Sensors</span>
+        <span class="tag">MYRIAN 3D Volumetry</span>
+        <span class="tag">Cyclotron &amp; PET QA</span>
+      </div>
+      <div class="card">
+        <h3>Analytics &amp; Quality Systems</h3>
+        <span class="tag">Python</span>
+        <span class="tag">SQL</span>
+        <span class="tag">Lean Six Sigma (CSSGB)</span>
+        <span class="tag">Protocol Standardization</span>
+      </div>
+    </div>
+  </section>
 
-**Sales & Application Engineer @ Modimedicare, Mumbai (Feb 2021 - June 2022)**
-- Products: RITA Radiofrequency Ablation System, SOLERO Microwave Ablation System, PAXMAN Scalp Cooling System (Service Only), MYRIAN 3D Volumetry Workstations by INTRASENSE, MEDECOM Medmammo Workstations, Irillic .nm Fluorescence Imaging System, Designs For Vision Dental Loupes & Lights, SIMTEK Syringe Infusion Pump
-- Provided technical troubleshooting and problem solving for clients with installed equipment or system issues.
+  <section id="projects">
+    <h2>Featured Applied &amp; Research Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>3D Optical Motion Capture in Cricket Biomechanics</h3>
+        <div class="meta">University of Mumbai Collaboration | Qualisys AB Systems</div>
+        <p>Executed multi-camera spatial calibration, anatomical marker placement, and 3D kinematic data acquisition to analyze high-velocity bowling mechanics in competitive athletes.</p>
+      </div>
+      <div class="card">
+        <h3>Clinical Gait Analysis Laboratory Operations</h3>
+        <div class="meta">Jupiter Hospitals | Clinical Biomechanics</div>
+        <p>Managed hardware calibration, sensor maintenance, and data quality assurance protocols for clinical pathological gait assessments.</p>
+      </div>
+      <div class="card">
+        <h3>Fluid-Structure Kinematics via Optical Tracking</h3>
+        <div class="meta">IIT Bombay (Hydroelectric Eng. Dept.)</div>
+        <p>Supported experimental setup and 3D optical motion-capture tracking for buoyancy and dynamic displacement analysis.</p>
+      </div>
+      <div class="card">
+        <h3>Predictive Reliability &amp; Medical Systems Analytics</h3>
+        <div class="meta">Tata Memorial Centre (HBCHRC) | Scientific Officer</div>
+        <p>Developed Python/SQL tracking workflows and Lean Six Sigma statistical models to optimize uptime across critical oncology and diagnostic instrumentation.</p>
+      </div>
+    </div>
+  </section>
 
-**Executive Cyclotron Operator @ Nueclear Healthcare Pvt Ltd, Navi Mumbai (Nov 2019 - Aug 2020)**
-- To learn, understand & implement daily routine operations at MNC for 18F Radioisotope Production, FDG Synthesis, Quality Control & Dispatch
-- Perform Radiation Surveillance in Cyclotron premises and enter data in Pre Irradiation Checklist & Operation Datasheet
-- Complete all assigned tasks along with the documentation & record keeping of the 18F-FDG/PSMA production details.
+  <section id="experience">
+    <h2>Research &amp; Engineering Experience</h2>
+    <div class="card">
+      <h3>Scientific Officer (SB) &amp; Biomedical Engineer</h3>
+      <div class="meta">Homi Bhabha Cancer Hospital &amp; Research Centre (Tata Memorial Centre) | July 2022 – Present</div>
+      <ul>
+        <li>Delivered undergraduate lectures and practical lab instruction for 1st-year BSc Biomedical Sciences students.</li>
+        <li>Applied Python, SQL, and Lean Six Sigma methodologies to model equipment reliability and predictive maintenance.</li>
+        <li>Led technical validation, OEM demonstrations, and clinical training for diagnostic and therapeutic medical systems.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Applications &amp; Imaging Engineer (3D Volumetry &amp; Radiopharmaceuticals)</h3>
+      <div class="meta">Modi Medicare &amp; Nueclear Healthcare Ltd. | Nov 2019 – July 2022</div>
+      <ul>
+        <li>Trained clinicians on MYRIAN whole-body 3D volumetry workstations for quantitative anatomical reconstruction.</li>
+        <li>Managed cyclotron production QA and regulatory compliance for 18-F FDG and 18-F PSMA PET imaging isotopes.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Motion Capture &amp; Clinical Instrumentation Specialist</h3>
+      <div class="meta">MedTech India | Feb 2019 – Nov 2019</div>
+      <ul>
+        <li>Provided technical execution for Qualisys AB optical motion-capture studies across university sports science and engineering labs.</li>
+        <li>Maintained clinical gait analysis laboratories and authored technical performance reports.</li>
+      </ul>
+    </div>
+  </section>
 
-**Sales & Service Support Executive @ MedTech India, Mumbai (Feb 2019 - Nov 2019)**
-- Product: Qualisys AB Motion Capture Systems
-- Assissted in Cricket Bowling Action analysis project at Mumbai University, Kalina Campus
-- Assissted in IIT-Mumbai Hydroelectric Engineering Dept Project on Buoyancy analysis of certain water bodies when subjected to Artificial Wave using Mocap system & software (installation)
-- Maintenance of Gait Analysis Mocap systems at Gait Lab Dept, Jupiter Hospitals, Thane.
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <h3>Master in High Performance Sport: Strength &amp; Conditioning</h3>
+      <div class="meta">UCAM Universidad Católica San Antonio de Murcia, Spain | Expected: April 2027</div>
+      <p>Focus: Exercise Physiology, Neuromuscular Adaptation, Athlete Load Monitoring, and Applied Biomechanics.</p>
+    </div>
+    <div class="card">
+      <h3>Graduate Coursework in MSc Biomedical Engineering</h3>
+      <div class="meta">Ghent University, Belgium | Sept 2016 – Dec 2017</div>
+      <p>Completed 1.5 years of graduate coursework in biomedical instrumentation, signal processing, and medical device design.</p>
+    </div>
+    <div class="card">
+      <h3>Bachelor of Engineering (B.E.) in Biomedical Engineering</h3>
+      <div class="meta">Vidyalankar Institute of Technology, University of Mumbai | 2011 – 2014</div>
+    </div>
+  </section>
+</main>
 
-**Sales and Service Engineer @ Trivitron Healthcare Pvt Ltd, Navi Mumbai (Oct 2015 - Dec 2015)**
-- Product: Nikkiso Dialysis Equipment
-- Liaised with assigned accounts to foster relationship development.
-- Gained extensive knowledge of products and services to provide best-in-class sales engineering solutions.
+<footer>
+  &copy; 2026 Omkar Dicholkar &bull; Built for Doctoral &amp; Research Applications
+</footer>
 
-**Executive Field Service Engineer @ Healthware Pvt Ltd, Mumbai (Apr 2015 - Aug 2015)**
-- Products: Dornier Medtech Lithotripsy equipment, LISA Surgical Laser, EMS Lithoclast
-- Improved equipment reliability by conducting thorough field service repairs and maintenance tasks.
-- Conducted regular equipment inspections, identifying potential issues before they escalated into costly repairs or downtime events.
-
-## Projects
-### Advanced Excel project on Call Centre Data
-Produced Data-driven insights and actionable recommendations based on sentiment analysis and root cause identification. 
-Used Real-time monitoring dashboard for tracking all the Project Goals. Tools used- MS Excel with Dashboarding
-
-### PowerBI project on analyzing Airbnb Data
-Revealed insights into user experiences and satisfaction levels with the numerous listed stays.
-Goals- Assessing District Location Scores, Examining Host Response Time Impact, Visualizing Airbnb Listing Prices, Analyzing Composite Scores, Calculating Listing Age and Host Tenure, Property Type Price Analysis, Crafting a Comprehensive City Insights Report. Tools used- MS Excel & MS PowerBI
-
-### SQL Data Analysis and Visualization with Power BI project for FDA Drug data.
-Scripted queries for Identifying approval trends, Segmentation Analysis Based on Drug Marketing Status, Analysing Products, Exploring Therapeutic classes & Approval trends.
-Used Power BI for visualizations of certain project goals. Tools used- MySQL & MS PowerBI
-
-### Python to conduct an end-to-end Exploratory Data Analysis (EDA) on the Bank Telemarketing Data.
-Performed analysis on campaign dataset, identifying patterns and providing insights to improve the positive response rate.
-The analysis involved examining customer demographics, temporal trends, and other factors influencing the success of the campaign, ultimately offering recommendations for targeted improvements in the bank's marketing strategy. Tools used- Python/Jupyter Notebook
-
-### Certifications
+</body>
+</html>
